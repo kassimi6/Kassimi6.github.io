@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kassimi6.twa",
+        "sha256_cert_fingerprints": ["0B:D7:07:A7:8E:BB:FD:CF:FA:90:36:60:DA:1D:4E:38:C5:F0:BF:F6:D8:8D:6F:FD:B7:1B:2B:39:6C:96:6A:9F"]
+      }
+    }]
